@@ -96,3 +96,12 @@ curl -H "Authorization: Bearer <token>" http://localhost:3000/api/projects
 - Tailwind CSS 3
 - bcryptjs + jsonwebtoken
 - Vitest 2 (testing)
+
+
+## Application Testing
+
+### list of Bugs
+ Bugs.md file at path "D:\Assignment\qa-taskboard-assessment\Bugs.md" contains the required information about the bugs
+ 
+### Supporting Screenshorts for Bugs
+folder Screenshorts at path "D:\Assignment\qa-taskboard-assessment\Screenshorts" contains all the required screenshorts.

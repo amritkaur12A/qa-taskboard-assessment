@@ -67,7 +67,7 @@ describe("task access control", () => {
       },
       body: JSON.stringify({ title: "viewer create attempt" }),
     });
-    expect(res.status).toBe(401);
+    expect(res.status).toBe(403); //updated status code as viewer has no permision to create a task
   });
 
   // Test C
@@ -82,4 +82,25 @@ describe("task access control", () => {
     });
     expect(res.status).toBe(201);
   });
+
+  // Test D
+  it("cannot create a task without a title", async () => {
+    const res = await fetch(`${BASE_URL}/api/projects/${projectId}/tasks`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${tokens.arjun}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({}),
+    });
+    expect(res.status).toBe(400);
+  });
+
+
+// Test E
+it("an unauthenticated user cannot view project tasks", async () => {
+  const res = await fetch(`${BASE_URL}/api/projects/${projectId}/tasks`);
+
+  expect(res.status).toBe(401);
+});
 });
