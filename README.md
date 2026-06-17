@@ -105,3 +105,7 @@ curl -H "Authorization: Bearer <token>" http://localhost:3000/api/projects
  
 ### Supporting Screenshorts for Bugs
 folder Screenshorts at path "D:\Assignment\qa-taskboard-assessment\Screenshorts" contains all the required screenshorts.
+
+## Screen Recording Links
+Part 1: https://www.loom.com/share/6e3be76673c44cfeb6daebab4c761d70
+Part 2: https://www.loom.com/share/18d39e4514694888abc17e491f99be71
